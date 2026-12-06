@@ -1,0 +1,49 @@
+{
+  "interpretation": "Descriptive in-sample variance fractions. Study size and the presence of a primary-minimal reference are nuisance proxies. Associations do not identify causal denominator effects.",
+  "CrossStudy_NEE2026": {
+    "Scaled_Geometric_mean_abundance": {
+      "between_study_mean_R2_n_ref": 0.06538999517938227,
+      "site_R2_n_ref": 0.0357955940553073,
+      "site_R2_log_study_max_only": 0.05061353308221983,
+      "site_R2_n_ref_plus_log_study_max": 0.1018879011941971,
+      "log_study_max_R2_n_ref": 0.0446769426328415
+    },
+    "Scaled_Species_richness": {
+      "between_study_mean_R2_n_ref": 0.14325774835788807,
+      "site_R2_n_ref": 0.07785701176141513,
+      "site_R2_log_study_max_only": 0.00034802941840472723,
+      "site_R2_n_ref_plus_log_study_max": 0.07845525477948057,
+      "log_study_max_R2_n_ref": 0.00014184529382488265
+    },
+    "log1p_Species_richness": {
+      "between_study_mean_R2_n_ref": 0.01640127628083876,
+      "site_R2_n_ref": 0.020885690017283354,
+      "site_R2_log_study_max_only": 0.6834082168518809,
+      "site_R2_n_ref_plus_log_study_max": 0.6996358182081699,
+      "log_study_max_R2_n_ref": 0.00014184529382488265
+    }
+  },
+  "SpatialBlock_Full31k": {
+    "Scaled_Geometric_mean_abundance": {
+      "between_study_mean_R2_n_ref": 0.3925391636083839,
+      "site_R2_n_ref": 0.08245419868003978,
+      "site_R2_log_study_max_only": 0.023307042089309782,
+      "site_R2_n_ref_plus_log_study_max": 0.1277621447818419,
+      "log_study_max_R2_n_ref": 0.07905799421626913
+    },
+    "Scaled_Species_richness": {
+      "between_study_mean_R2_n_ref": 0.42200870161946413,
+      "site_R2_n_ref": 0.12186480231940977,
+      "site_R2_log_study_max_only": 9.02744092368124e-06,
+      "site_R2_n_ref_plus_log_study_max": 0.12312827432531503,
+      "log_study_max_R2_n_ref": 0.004312228795017248
+    },
+    "log1p_Species_richness": {
+      "between_study_mean_R2_n_ref": 0.07134133043759372,
+      "site_R2_n_ref": 0.05609368690306138,
+      "site_R2_log_study_max_only": 0.6896383504342257,
+      "site_R2_n_ref_plus_log_study_max": 0.715307024896168,
+      "log_study_max_R2_n_ref": 0.004312228795017248
+    }
+  }
+}

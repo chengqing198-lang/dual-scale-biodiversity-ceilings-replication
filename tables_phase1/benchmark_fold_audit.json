@@ -1,0 +1,1246 @@
+{
+  "regimes": {
+    "CrossStudy_NEE2026": {
+      "1": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 49,
+        "n_train": 19903,
+        "n_test": 4958,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.03350870568648612,
+              "sigma_e2": 0.02994617597450717
+            },
+            {
+              "sigma_u2": 0.031520890488765586,
+              "sigma_e2": 0.03546674975051757
+            },
+            {
+              "sigma_u2": 1.0218480048006524,
+              "sigma_e2": 0.18649209881049478
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.029075328881233188,
+            "sigma_u2": 0.03128668765678121,
+            "intercept": 0.05599167657318038,
+            "weights": [
+              0.7258968035188197,
+              0.0,
+              0.5776381369593712,
+              0.03666457392946679
+            ],
+            "within_loss_weight": 0,
+            "B2_StaticLocal_GBDT_trees": 11,
+            "B3_NaiveBuffer_GBDT_trees": 1,
+            "B2_strict_trees": 7
+          },
+          "Scaled_Species_richness": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.03461555693254462,
+            "sigma_u2": 0.029412188194468,
+            "intercept": 0.08278142151353379,
+            "weights": [
+              0.5138044977117762,
+              0.0,
+              0.5364923200388828,
+              0.2224661932976514
+            ],
+            "within_loss_weight": 0,
+            "B2_StaticLocal_GBDT_trees": 7,
+            "B3_NaiveBuffer_GBDT_trees": 6,
+            "B2_strict_trees": 6
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.1781768504324504,
+            "sigma_u2": 0.88228402303849,
+            "intercept": 0.437793101327816,
+            "weights": [
+              0.7604388804208803,
+              0.0,
+              1.2660535037866598,
+              0.0
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 20,
+            "B3_no_protocol_trees": 25
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.029000416871315264,
+            "sigma_u2": 0.030881505498657074,
+            "intercept": -0.07161639660987129,
+            "weights": [
+              1.0428182934041181,
+              0.0,
+              0.6694639834318659,
+              0.03195219679244275
+            ],
+            "within_loss_weight": 0,
+            "B2_with_protocol_trees": 33,
+            "B3_with_protocol_trees": 24
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.03453633882479806,
+            "sigma_u2": 0.02826739523386736,
+            "intercept": 0.025014375276942225,
+            "weights": [
+              0.7186938653256083,
+              0.0,
+              0.7099809645488135,
+              0.13225195226378328
+            ],
+            "within_loss_weight": 0,
+            "B2_with_protocol_trees": 21,
+            "B3_with_protocol_trees": 46
+          },
+          "log1p_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.17700105183145554,
+            "sigma_u2": 0.8507280049507223,
+            "intercept": -0.8808777931954839,
+            "weights": [
+              1.2383553787456392,
+              0.0,
+              1.4084425509129623,
+              0.07018769919633716
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 148,
+            "B3_NaiveBuffer_GBDT_trees": 151,
+            "B2_strict_trees": 115
+          }
+        }
+      },
+      "2": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 51,
+        "n_train": 19907,
+        "n_test": 4954,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.033931995335633916,
+              "sigma_e2": 0.02989735089281575
+            },
+            {
+              "sigma_u2": 0.03517721272512248,
+              "sigma_e2": 0.03534169690597128
+            },
+            {
+              "sigma_u2": 1.1792119121799112,
+              "sigma_e2": 0.18171140722166418
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.02875287154067567,
+            "sigma_u2": 0.0263533994352653,
+            "intercept": -0.06542768707881669,
+            "weights": [
+              1.0379162121026246,
+              0.09783120392016154,
+              0.5917084026148877,
+              0.0027801377437139184
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 38,
+            "B3_NaiveBuffer_GBDT_trees": 31,
+            "B2_strict_trees": 61
+          },
+          "Scaled_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.03426819302223347,
+            "sigma_u2": 0.026084761860799485,
+            "intercept": 0.2787780380868398,
+            "weights": [
+              0.03573644449538598,
+              0.08103744483486967,
+              0.05915018538009811,
+              0.3364948371694704
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 2,
+            "B3_NaiveBuffer_GBDT_trees": 1,
+            "B2_strict_trees": 3
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.17384335881868096,
+            "sigma_u2": 0.9105298968024859,
+            "intercept": -0.16358064705521613,
+            "weights": [
+              1.0094541931504817,
+              0.0,
+              1.2890635396237842,
+              0.0
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 82,
+            "B3_no_protocol_trees": 181
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.028650892661971183,
+            "sigma_u2": 0.025426768132617267,
+            "intercept": -0.01883708301828485,
+            "weights": [
+              0.8946254399504796,
+              0.060431085362960775,
+              0.5314151321296201,
+              0.0437448781095343
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 48,
+            "B3_with_protocol_trees": 86
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.03414850089697345,
+            "sigma_u2": 0.02115994235227707,
+            "intercept": 0.05337325541821658,
+            "weights": [
+              0.520351108979794,
+              0.2606755783107731,
+              0.19733504446305716,
+              0.26943574652825664
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 38,
+            "B3_with_protocol_trees": 76
+          },
+          "log1p_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.1728891369216996,
+            "sigma_u2": 0.8698092780290111,
+            "intercept": -0.6313587352587291,
+            "weights": [
+              1.1945911955903208,
+              0.0,
+              1.208873238934582,
+              0.0
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 144,
+            "B3_NaiveBuffer_GBDT_trees": 143,
+            "B2_strict_trees": 88
+          }
+        }
+      },
+      "3": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 51,
+        "n_train": 19849,
+        "n_test": 5012,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.031427677614153084,
+              "sigma_e2": 0.030053238141950187
+            },
+            {
+              "sigma_u2": 0.03191407884629401,
+              "sigma_e2": 0.0346670591187798
+            },
+            {
+              "sigma_u2": 1.0025365992598485,
+              "sigma_e2": 0.1798276871721257
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.029497068078165798,
+            "sigma_u2": 0.02906166341673526,
+            "intercept": 0.026764678057354385,
+            "weights": [
+              0.7080716681755755,
+              0.509816370748777,
+              0.705377672981703,
+              0.11854330634448085
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 13,
+            "B3_NaiveBuffer_GBDT_trees": 10,
+            "B2_strict_trees": 44
+          },
+          "Scaled_Species_richness": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.0340623816558032,
+            "sigma_u2": 0.03042355509144353,
+            "intercept": 0.1663300965833293,
+            "weights": [
+              0.32236796620335334,
+              0.30680031635387733,
+              0.6278121117847207,
+              0.2531391206471029
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 26,
+            "B3_NaiveBuffer_GBDT_trees": 41,
+            "B2_strict_trees": 21
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.17514129446702564,
+            "sigma_u2": 0.8501864057702634,
+            "intercept": 0.2435152585624354,
+            "weights": [
+              0.845555678630269,
+              1.9709426060011597,
+              1.1908026990458702,
+              0.0
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 57,
+            "B3_no_protocol_trees": 66
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.029336190132319584,
+            "sigma_u2": 0.02965195334711122,
+            "intercept": -0.07288905923229866,
+            "weights": [
+              0.9788489960763551,
+              0.46720732280640326,
+              0.720751510624457,
+              0.09452432755471243
+            ],
+            "within_loss_weight": 0,
+            "B2_with_protocol_trees": 32,
+            "B3_with_protocol_trees": 31
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.03401757998929766,
+            "sigma_u2": 0.026838455389789184,
+            "intercept": -0.06741014884367791,
+            "weights": [
+              0.6244820694423594,
+              0.25521778424201813,
+              0.46806568073251253,
+              0.3849808476852906
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 19,
+            "B3_with_protocol_trees": 17
+          },
+          "log1p_Species_richness": {
+            "H": 0.25,
+            "ridge": 4.0,
+            "sigma_e2": 0.1751336033226588,
+            "sigma_u2": 0.7233827266512591,
+            "intercept": -0.44212786907522705,
+            "weights": [
+              0.9391732411237655,
+              1.4956942108952571,
+              0.9582985172097281,
+              0.18734478425160367
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 61,
+            "B3_NaiveBuffer_GBDT_trees": 80,
+            "B2_strict_trees": 85
+          }
+        }
+      },
+      "4": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 47,
+        "n_train": 19889,
+        "n_test": 4972,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.03693935279449272,
+              "sigma_e2": 0.02975287655822546
+            },
+            {
+              "sigma_u2": 0.03661989998747034,
+              "sigma_e2": 0.0358475484023265
+            },
+            {
+              "sigma_u2": 1.1095909093444802,
+              "sigma_e2": 0.1865925381538606
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.028746771254865796,
+            "sigma_u2": 0.028996235340787904,
+            "intercept": -0.06018460417568022,
+            "weights": [
+              0.9378839189424637,
+              0.0,
+              0.48296153562062866,
+              0.09970385270608881
+            ],
+            "within_loss_weight": 0,
+            "B2_StaticLocal_GBDT_trees": 96,
+            "B3_NaiveBuffer_GBDT_trees": 62,
+            "B2_strict_trees": 86
+          },
+          "Scaled_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.03469148978889869,
+            "sigma_u2": 0.030938248446971923,
+            "intercept": 0.019534963400963445,
+            "weights": [
+              0.677696360198976,
+              0.0,
+              0.36679015296983064,
+              0.1580992805915779
+            ],
+            "within_loss_weight": 0,
+            "B2_StaticLocal_GBDT_trees": 105,
+            "B3_NaiveBuffer_GBDT_trees": 38,
+            "B2_strict_trees": 74
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.1786664379332212,
+            "sigma_u2": 0.8783358424093411,
+            "intercept": -0.10718707464806077,
+            "weights": [
+              0.6156590996524354,
+              0.0,
+              0.36845111977355444,
+              0.34383144820413464
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 193,
+            "B3_no_protocol_trees": 61
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.028571204944618806,
+            "sigma_u2": 0.028690038673250085,
+            "intercept": -0.0661280837098095,
+            "weights": [
+              1.0609109022563612,
+              0.0,
+              0.7356674160586752,
+              0.0
+            ],
+            "within_loss_weight": 0,
+            "B2_with_protocol_trees": 98,
+            "B3_with_protocol_trees": 98
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.034579231330563016,
+            "sigma_u2": 0.029193708069984448,
+            "intercept": -0.11000206517161126,
+            "weights": [
+              0.8481772891471538,
+              0.0,
+              0.3658268501324809,
+              0.23127701569751902
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 54,
+            "B3_with_protocol_trees": 18
+          },
+          "log1p_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.17760396579416912,
+            "sigma_u2": 0.8279394075802158,
+            "intercept": -0.7087030928471565,
+            "weights": [
+              0.8662365209103474,
+              0.0,
+              0.521891318454954,
+              0.35868902276570314
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 353,
+            "B3_NaiveBuffer_GBDT_trees": 293,
+            "B2_strict_trees": 275
+          }
+        }
+      },
+      "5": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 46,
+        "n_train": 19896,
+        "n_test": 4965,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.03258182467943321,
+              "sigma_e2": 0.028556361865473636
+            },
+            {
+              "sigma_u2": 0.03385621604523334,
+              "sigma_e2": 0.03402552753374031
+            },
+            {
+              "sigma_u2": 1.0466022833568545,
+              "sigma_e2": 0.1766304326241481
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.027434006008798088,
+            "sigma_u2": 0.02599194349235112,
+            "intercept": 0.0006306961028009206,
+            "weights": [
+              0.9133084517159076,
+              0.0,
+              0.811652098843992,
+              0.0
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 17,
+            "B3_NaiveBuffer_GBDT_trees": 14,
+            "B2_strict_trees": 5
+          },
+          "Scaled_Species_richness": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.03316438344625439,
+            "sigma_u2": 0.031443215773091046,
+            "intercept": 0.09581308724072984,
+            "weights": [
+              0.6748420801047973,
+              0.32487212411875893,
+              0.8338925315901138,
+              0.03230136890845598
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 7,
+            "B3_NaiveBuffer_GBDT_trees": 12,
+            "B2_strict_trees": 2
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.16836688858038684,
+            "sigma_u2": 0.8584912133058821,
+            "intercept": -0.9365570607677154,
+            "weights": [
+              1.0488986461861627,
+              0.0,
+              0.9293830150949678,
+              0.2853680626075039
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 52,
+            "B3_no_protocol_trees": 32
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.027617501865591008,
+            "sigma_u2": 0.029984232639173623,
+            "intercept": -0.0968798687366807,
+            "weights": [
+              1.0964689528036182,
+              0.0,
+              0.7386366515104374,
+              0.05980094645626367
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 39,
+            "B3_with_protocol_trees": 19
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.03307040576699898,
+            "sigma_u2": 0.030324871787374624,
+            "intercept": -0.018465301358253527,
+            "weights": [
+              0.7497395742264102,
+              0.2048312756988668,
+              0.5649252952008342,
+              0.17245885787434906
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 40,
+            "B3_with_protocol_trees": 24
+          },
+          "log1p_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.16717381731628747,
+            "sigma_u2": 0.8372689038270302,
+            "intercept": -1.7754240995149342,
+            "weights": [
+              1.2509286418331185,
+              0.0,
+              0.5723002621169924,
+              0.44174463672555686
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 27,
+            "B3_NaiveBuffer_GBDT_trees": 16,
+            "B2_strict_trees": 14
+          }
+        }
+      },
+      "published": {
+        "SBM": {
+          "raw_rows": 24861,
+          "site_fold_disagreements": 0,
+          "source_observations_different_from_all_species": 0,
+          "multirow_sites": 0,
+          "site_aggregation": "arithmetic mean of supplied predictions"
+        },
+        "BRM": {
+          "raw_rows": 24861,
+          "site_fold_disagreements": 0,
+          "source_observations_different_from_all_species": 0,
+          "multirow_sites": 0,
+          "site_aggregation": "arithmetic mean of supplied predictions"
+        },
+        "BTM": {
+          "raw_rows": 25104,
+          "site_fold_disagreements": 9851,
+          "source_observations_different_from_all_species": 482,
+          "multirow_sites": 243,
+          "site_aggregation": "arithmetic mean of supplied predictions"
+        }
+      }
+    },
+    "SpatialBlock_Full31k": {
+      "1": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 0,
+        "n_train": 24878,
+        "n_test": 6219,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.031302057405243854,
+              "sigma_e2": 0.03889675408657353
+            },
+            {
+              "sigma_u2": 0.03459122195344616,
+              "sigma_e2": 0.04098731265215314
+            },
+            {
+              "sigma_u2": 1.1099195540881048,
+              "sigma_e2": 0.21193551249046758
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.2,
+            "ridge": 64.0,
+            "sigma_e2": 0.03793583275109243,
+            "sigma_u2": 0.030668823550557184,
+            "intercept": 0.07933122213883398,
+            "weights": [
+              0.5281586329417357,
+              0.0,
+              0.7002645172282264,
+              0.08251358652209631
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 84,
+            "B3_NaiveBuffer_GBDT_trees": 163,
+            "B2_strict_trees": 32
+          },
+          "Scaled_Species_richness": {
+            "H": 0.25,
+            "ridge": 4.0,
+            "sigma_e2": 0.03973842338689423,
+            "sigma_u2": 0.028238526826762478,
+            "intercept": -0.04332980306630996,
+            "weights": [
+              0.7043917672443895,
+              0.49221653021360545,
+              0.5209892908169773,
+              0.16223477873762482
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 31,
+            "B3_NaiveBuffer_GBDT_trees": 65,
+            "B2_strict_trees": 60
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.2,
+            "ridge": 4.0,
+            "sigma_e2": 0.20240296443735928,
+            "sigma_u2": 0.9101754782121404,
+            "intercept": -1.2731064494447963,
+            "weights": [
+              1.2063808694649156,
+              0.0,
+              0.9424192588033482,
+              0.17345229008939994
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 75,
+            "B3_no_protocol_trees": 111
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.2,
+            "ridge": 64.0,
+            "sigma_e2": 0.03770148656680672,
+            "sigma_u2": 0.029946251741044826,
+            "intercept": -0.015195488240153987,
+            "weights": [
+              0.6775280392263069,
+              0.0,
+              0.610139866200504,
+              0.14839422558191978
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 194,
+            "B3_with_protocol_trees": 236
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.25,
+            "ridge": 4.0,
+            "sigma_e2": 0.03960810258631334,
+            "sigma_u2": 0.022959804928601873,
+            "intercept": -0.2551322698086098,
+            "weights": [
+              1.1524411609330971,
+              0.7964391800216872,
+              0.5547900513823679,
+              0.09115695369836506
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 265,
+            "B3_with_protocol_trees": 309
+          },
+          "log1p_Species_richness": {
+            "H": 0.2,
+            "ridge": 4.0,
+            "sigma_e2": 0.2019670126970364,
+            "sigma_u2": 0.7619176312403381,
+            "intercept": -1.0258857607235128,
+            "weights": [
+              0.8679150593703711,
+              0.0,
+              0.2585797543939841,
+              0.43078243366895663
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 86,
+            "B3_NaiveBuffer_GBDT_trees": 155,
+            "B2_strict_trees": 86
+          }
+        }
+      },
+      "2": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 0,
+        "n_train": 24878,
+        "n_test": 6219,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.03298057910070317,
+              "sigma_e2": 0.037762691286576486
+            },
+            {
+              "sigma_u2": 0.03294013357089802,
+              "sigma_e2": 0.03948463730274874
+            },
+            {
+              "sigma_u2": 1.1104484892683302,
+              "sigma_e2": 0.2044831300795625
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.03696619535526345,
+            "sigma_u2": 0.031732682926341155,
+            "intercept": 0.1814369872040452,
+            "weights": [
+              0.34980013658419024,
+              0.0,
+              0.9595993521733013,
+              0.06344515322187355
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 12,
+            "B3_NaiveBuffer_GBDT_trees": 16,
+            "B2_strict_trees": 50
+          },
+          "Scaled_Species_richness": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.03867182719496805,
+            "sigma_u2": 0.031801209265593024,
+            "intercept": 0.1444707153752715,
+            "weights": [
+              0.3247490176582553,
+              0.26083042162125597,
+              0.643279351700982,
+              0.24335180382285446
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 20,
+            "B3_NaiveBuffer_GBDT_trees": 14,
+            "B2_strict_trees": 49
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.19572149734139194,
+            "sigma_u2": 0.9653314580819388,
+            "intercept": -0.2437603141232656,
+            "weights": [
+              0.9461311149332851,
+              0.48779922935555026,
+              1.3164083350686586,
+              0.034873225020404894
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 76,
+            "B3_no_protocol_trees": 93
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.036778232450720275,
+            "sigma_u2": 0.03065982148976502,
+            "intercept": 0.02444097873097334,
+            "weights": [
+              0.7214466256832515,
+              0.06039546023275491,
+              0.9701169594623473,
+              0.028789307098961135
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 59,
+            "B3_with_protocol_trees": 52
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.038556293069201726,
+            "sigma_u2": 0.027655251349749346,
+            "intercept": -0.10861045993337798,
+            "weights": [
+              0.8130788860490265,
+              0.358785114795045,
+              0.7216606550817658,
+              0.18983100161142827
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 32,
+            "B3_with_protocol_trees": 84
+          },
+          "log1p_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.19514273909933197,
+            "sigma_u2": 0.8450850452515015,
+            "intercept": -0.6382401298173881,
+            "weights": [
+              1.1232055590560894,
+              0.31898090249423183,
+              1.285303192936917,
+              0.021396251269581845
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 211,
+            "B3_NaiveBuffer_GBDT_trees": 113,
+            "B2_strict_trees": 37
+          }
+        }
+      },
+      "3": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 0,
+        "n_train": 24878,
+        "n_test": 6219,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.032117150907992345,
+              "sigma_e2": 0.0388559080529204
+            },
+            {
+              "sigma_u2": 0.033795753116512485,
+              "sigma_e2": 0.04143565748444637
+            },
+            {
+              "sigma_u2": 1.1042019013941002,
+              "sigma_e2": 0.21035916215973555
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.037954853609120126,
+            "sigma_u2": 0.030061253366815994,
+            "intercept": 0.10213856372948532,
+            "weights": [
+              0.4371723934005409,
+              0.03830371099431733,
+              0.8233872840536458,
+              0.12645336899794468
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 86,
+            "B3_NaiveBuffer_GBDT_trees": 122,
+            "B2_strict_trees": 116
+          },
+          "Scaled_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.040316483846533684,
+            "sigma_u2": 0.0278067926411522,
+            "intercept": 0.15174230307516035,
+            "weights": [
+              0.35597820406840713,
+              0.10160406399219513,
+              0.570957747851254,
+              0.19417781479609025
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 116,
+            "B3_NaiveBuffer_GBDT_trees": 49,
+            "B2_strict_trees": 41
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.20171796516024496,
+            "sigma_u2": 0.9039664441115669,
+            "intercept": -0.4736693878873721,
+            "weights": [
+              1.0572434867496248,
+              0.0,
+              1.0048556615058293,
+              0.0
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 163,
+            "B3_no_protocol_trees": 169
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.037401490800374325,
+            "sigma_u2": 0.025608539305916254,
+            "intercept": 0.06063330289705887,
+            "weights": [
+              0.5818544791934684,
+              0.2087837123080457,
+              0.8917598352892718,
+              0.08671746015839164
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 122,
+            "B3_with_protocol_trees": 116
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.0401219166499096,
+            "sigma_u2": 0.02444114447528932,
+            "intercept": 0.015206874659974945,
+            "weights": [
+              0.6064397811678767,
+              0.17641981152072242,
+              0.3936959481592252,
+              0.18634774976687937
+            ],
+            "within_loss_weight": 0,
+            "B2_with_protocol_trees": 17,
+            "B3_with_protocol_trees": 19
+          },
+          "log1p_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.20084595673594194,
+            "sigma_u2": 0.7765246871392127,
+            "intercept": -0.9419754389791248,
+            "weights": [
+              1.2561373065236119,
+              0.0,
+              0.9016123209330588,
+              0.0
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 116,
+            "B3_NaiveBuffer_GBDT_trees": 96,
+            "B2_strict_trees": 194
+          }
+        }
+      },
+      "4": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 0,
+        "n_train": 24877,
+        "n_test": 6220,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.03420347473469287,
+              "sigma_e2": 0.03724889745174917
+            },
+            {
+              "sigma_u2": 0.03277050314217699,
+              "sigma_e2": 0.03919853875300682
+            },
+            {
+              "sigma_u2": 1.103115553687371,
+              "sigma_e2": 0.19987863463465577
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.036152655104357126,
+            "sigma_u2": 0.03042720441751049,
+            "intercept": 0.11105561234588412,
+            "weights": [
+              0.3465717013516996,
+              0.0,
+              0.47909346624170657,
+              0.1969086113359122
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 36,
+            "B3_NaiveBuffer_GBDT_trees": 25,
+            "B2_strict_trees": 11
+          },
+          "Scaled_Species_richness": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.03803985319213572,
+            "sigma_u2": 0.0287748998979898,
+            "intercept": 0.034965372557843266,
+            "weights": [
+              0.6137212619975098,
+              0.0,
+              0.7570542128747015,
+              0.12004567481091505
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 38,
+            "B3_NaiveBuffer_GBDT_trees": 55,
+            "B2_strict_trees": 27
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.2,
+            "ridge": 4.0,
+            "sigma_e2": 0.191603921584517,
+            "sigma_u2": 0.9325361949796693,
+            "intercept": -1.1397799650783562,
+            "weights": [
+              1.0327910990443823,
+              0.0,
+              0.3141773098924455,
+              0.3082235020529314
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 170,
+            "B3_no_protocol_trees": 141
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.036265070193287355,
+            "sigma_u2": 0.03154945968820088,
+            "intercept": 0.021178589356191047,
+            "weights": [
+              0.6454325887098947,
+              0.0,
+              0.6474244949417503,
+              0.10408935640654862
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 51,
+            "B3_with_protocol_trees": 26
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 64.0,
+            "sigma_e2": 0.03823930645293347,
+            "sigma_u2": 0.028978429780153775,
+            "intercept": -0.13398094816822131,
+            "weights": [
+              0.952297323777816,
+              0.0,
+              0.7413510221546741,
+              0.08107183381186299
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 51,
+            "B3_with_protocol_trees": 48
+          },
+          "log1p_Species_richness": {
+            "H": 0.2,
+            "ridge": 4.0,
+            "sigma_e2": 0.19099948981654566,
+            "sigma_u2": 0.8215244965068991,
+            "intercept": -1.1939477095144695,
+            "weights": [
+              1.1496763989505954,
+              0.0,
+              0.3105153612461624,
+              0.21910938325212104
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 78,
+            "B3_NaiveBuffer_GBDT_trees": 110,
+            "B2_strict_trees": 73
+          }
+        }
+      },
+      "5": {
+        "study_overlap": 0,
+        "spatial_block_overlap": 0,
+        "n_train": 24877,
+        "n_test": 6220,
+        "fits": {
+          "B1": [
+            {
+              "sigma_u2": 0.03056092997253999,
+              "sigma_e2": 0.03635350649108521
+            },
+            {
+              "sigma_u2": 0.03295685462537144,
+              "sigma_e2": 0.03818875025323848
+            },
+            {
+              "sigma_u2": 1.0978610241241165,
+              "sigma_e2": 0.17268007991356557
+            }
+          ],
+          "Scaled_Geometric_mean_abundance": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.03536211265581104,
+            "sigma_u2": 0.0255386793438577,
+            "intercept": -0.04380508243263431,
+            "weights": [
+              0.5029298197621481,
+              0.0,
+              0.42415996037376974,
+              0.37204301236813375
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 70,
+            "B3_NaiveBuffer_GBDT_trees": 146,
+            "B2_strict_trees": 90
+          },
+          "Scaled_Species_richness": {
+            "H": 0.2,
+            "ridge": 4.0,
+            "sigma_e2": 0.0370442792894053,
+            "sigma_u2": 0.026064327952500396,
+            "intercept": -0.05693833503410173,
+            "weights": [
+              0.5432397425551985,
+              0.5861148795769948,
+              0.3372101903773729,
+              0.356481728178515
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 36,
+            "B3_NaiveBuffer_GBDT_trees": 54,
+            "B2_strict_trees": 45
+          },
+          "log1p_Species_richness_no_protocol": {
+            "H": 0.2,
+            "ridge": 4.0,
+            "sigma_e2": 0.16621839344816744,
+            "sigma_u2": 0.8191605086888206,
+            "intercept": -0.860874321436476,
+            "weights": [
+              0.4730104754303945,
+              0.0,
+              0.0,
+              0.7638691012968782
+            ],
+            "within_loss_weight": 1,
+            "B2_no_protocol_trees": 44,
+            "B3_no_protocol_trees": 56
+          },
+          "Scaled_Geometric_mean_abundance_with_protocol": {
+            "H": 0.2,
+            "ridge": 4.0,
+            "sigma_e2": 0.0350053020941401,
+            "sigma_u2": 0.025091198095958406,
+            "intercept": -0.10842508300470144,
+            "weights": [
+              0.8397913648349684,
+              0.15664437514093116,
+              0.7465178011696677,
+              0.18584286084124146
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 47,
+            "B3_with_protocol_trees": 71
+          },
+          "Scaled_Species_richness_with_protocol": {
+            "H": 0.15,
+            "ridge": 4.0,
+            "sigma_e2": 0.036919932300291995,
+            "sigma_u2": 0.02253818044355206,
+            "intercept": 0.0462811160208183,
+            "weights": [
+              0.3281136722275187,
+              0.584248880110754,
+              0.11587900774384792,
+              0.44116300394776575
+            ],
+            "within_loss_weight": 1,
+            "B2_with_protocol_trees": 61,
+            "B3_with_protocol_trees": 52
+          },
+          "log1p_Species_richness": {
+            "H": 0.2,
+            "ridge": 4.0,
+            "sigma_e2": 0.16597980274052332,
+            "sigma_u2": 0.7042970777877839,
+            "intercept": -0.8776761908665196,
+            "weights": [
+              0.6494339424727865,
+              0.09930947274698865,
+              0.08373181363413919,
+              0.6035291265102466
+            ],
+            "within_loss_weight": 1,
+            "B2_StaticLocal_GBDT_trees": 69,
+            "B3_NaiveBuffer_GBDT_trees": 25,
+            "B2_strict_trees": 35
+          }
+        }
+      }
+    }
+  },
+  "peak_working_set_bytes": 611803136,
+  "random_state": 42,
+  "strict_matching": "B2_strict receives the union of B5 raw site covariates and both interaction bases. B5_strict is the identical B5 fit.",
+  "pool_inference": "Study-mean training design, applied to each held-out site's own environmental/protocol inputs.",
+  "missing_handling": "Negative area treated as missing. Signed edge distances use sign(x)*log1p(abs(x))."
+}
