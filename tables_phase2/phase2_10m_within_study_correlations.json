@@ -1,0 +1,57 @@
+{
+  "H_nat_1km": {
+    "Scaled_Geometric_mean_abundance": 0.06781,
+    "Scaled_Species_richness": 0.07031,
+    "log1p_Species_richness": 0.07908
+  },
+  "H_nat_10km": {
+    "Scaled_Geometric_mean_abundance": 0.07476,
+    "Scaled_Species_richness": 0.07149,
+    "log1p_Species_richness": 0.08629
+  },
+  "wc_nat_50m": {
+    "Scaled_Geometric_mean_abundance": 0.06239,
+    "Scaled_Species_richness": 0.07355,
+    "log1p_Species_richness": 0.08047
+  },
+  "wc_nat_150m": {
+    "Scaled_Geometric_mean_abundance": 0.06685,
+    "Scaled_Species_richness": 0.07787,
+    "log1p_Species_richness": 0.08479
+  },
+  "wc_nat_500m": {
+    "Scaled_Geometric_mean_abundance": 0.06253,
+    "Scaled_Species_richness": 0.07019,
+    "log1p_Species_richness": 0.07875
+  },
+  "canopy_10m": {
+    "Scaled_Geometric_mean_abundance": 0.09522,
+    "Scaled_Species_richness": 0.10486,
+    "log1p_Species_richness": 0.11994
+  },
+  "canopy_mean_150m": {
+    "Scaled_Geometric_mean_abundance": 0.10119,
+    "Scaled_Species_richness": 0.1079,
+    "log1p_Species_richness": 0.12112
+  },
+  "canopy_std_150m": {
+    "Scaled_Geometric_mean_abundance": 0.01608,
+    "Scaled_Species_richness": 0.01631,
+    "log1p_Species_richness": 0.01702
+  },
+  "aef_disp_150m": {
+    "Scaled_Geometric_mean_abundance": 0.01084,
+    "Scaled_Species_richness": 0.01577,
+    "log1p_Species_richness": 0.02286
+  },
+  "aef_cos_150m": {
+    "Scaled_Geometric_mean_abundance": -0.00555,
+    "Scaled_Species_richness": -0.00225,
+    "log1p_Species_richness": -0.01305
+  },
+  "wc_shannon_150m": {
+    "Scaled_Geometric_mean_abundance": -0.00478,
+    "Scaled_Species_richness": -0.00785,
+    "log1p_Species_richness": -0.00538
+  }
+}

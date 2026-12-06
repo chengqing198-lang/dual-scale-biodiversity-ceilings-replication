@@ -1,0 +1,20 @@
+{
+  "CrossStudy_NEE2026": {
+    "n_studies_total": 445,
+    "n_HighPrec_GPS_studies": 334,
+    "n_HighPrec_GPS_sites": 16702,
+    "n_Coarse_Rounded_studies": 111,
+    "n_Coarse_Rounded_sites": 8159,
+    "median_frac_uniq_10m": 1.0,
+    "median_frac_uniq_1km": 0.6666666666666666
+  },
+  "SpatialBlock_Full31k": {
+    "n_studies_total": 718,
+    "n_HighPrec_GPS_studies": 558,
+    "n_HighPrec_GPS_sites": 21310,
+    "n_Coarse_Rounded_studies": 160,
+    "n_Coarse_Rounded_sites": 9787,
+    "median_frac_uniq_10m": 1.0,
+    "median_frac_uniq_1km": 0.8
+  }
+}

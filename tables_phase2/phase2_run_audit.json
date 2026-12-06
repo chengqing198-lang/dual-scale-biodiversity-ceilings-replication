@@ -1,0 +1,913 @@
+{
+  "device": "cuda",
+  "gpu_name": "NVIDIA GB10",
+  "torch_version": "2.14.1+cu130",
+  "lightgbm_version": "4.7.0",
+  "elapsed_seconds": 992.96,
+  "input_hashes": {
+    "alpha_all_species.parquet": "f735b7ce423490720a6cd181008ebbd9626b2e81346d2e58d8b756047db2b1f0",
+    "predicts_metacommunity_features.parquet": "6650c7dc0afb141a6d71f69d95a4638c4c175b56f17f0865d16b1f9d7bf08afe",
+    "predicts_10m_embeddings_features.parquet": "52e79d6cdd1bd85f55005967711da463d3dee504aef1fd4ba1d6df1522bdd1a7",
+    "oof_predictions_CrossStudy_NEE2026.parquet": "c3c8420157c1ee5f122bd4dd511bd73dfbab4cd64ecf92bcd6e832eb03884d81",
+    "oof_predictions_SpatialBlock_Full31k.parquet": "044311c1014ccf17876f803d578fe964f99249c97fcb6bf4a4f2554e036605e9",
+    "biotime2_external_cohort.parquet": "504ecdd3996df1f312c226307bdd3d223c46732b338715fb96844c10acdb21b2",
+    "biotime2_10m_embeddings_features.parquet": "015ad5c94113a4cfcf345a4caf2a59725d3624aa235efbf763cd2a17c74d173d",
+    "biotime2_1km_earthenv_features.parquet": "48774c6dacc5a9219514a70690f93f01986557def31dd466665a38b5f7e0b3ab"
+  },
+  "fold_audits": {
+    "CrossStudy_NEE2026": {
+      "fold_1": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 1.5,
+          "m5_nnls_weights": [
+            0.24497,
+            0.0,
+            0.0,
+            0.00035,
+            0.53558,
+            0.00766,
+            0.08377
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 0.5,
+          "m5_nnls_weights": [
+            0.32519,
+            0.0,
+            0.16284,
+            0.0,
+            0.40153,
+            0.0,
+            0.09039
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.37104,
+            0.08446,
+            0.133,
+            0.0,
+            0.43924,
+            0.0,
+            0.12794
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      },
+      "fold_2": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.29337,
+            0.5158,
+            0.03652,
+            0.18839,
+            0.04763,
+            0.15231
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.36523,
+            0.38979,
+            0.0,
+            0.0,
+            0.08779,
+            0.24351
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.0688,
+            0.65038,
+            0.0,
+            0.0,
+            0.0,
+            0.34642
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      },
+      "fold_3": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.00837,
+            0.47271,
+            0.0,
+            0.05808,
+            0.51026,
+            0.1034,
+            0.0583
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.52264,
+            0.0,
+            0.0,
+            0.67352,
+            0.03365,
+            0.06452
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.46752,
+            0.0,
+            0.32686,
+            0.04394,
+            0.14136,
+            0.07909,
+            0.08852
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      },
+      "fold_4": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            20000.0,
+            1.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.30188,
+            0.0,
+            0.44918,
+            0.23231,
+            0.0,
+            0.05052,
+            0.0184
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.26989,
+            0.66281,
+            0.0,
+            0.04934,
+            0.08109,
+            0.03379
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.24756,
+            0.0,
+            0.09119,
+            0.0,
+            0.5958,
+            0.0,
+            0.18088
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      },
+      "fold_5": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.22731,
+            0.67476,
+            0.20342,
+            0.0,
+            0.03131,
+            0.06859
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.47716,
+            0.42468,
+            0.0,
+            0.01272,
+            0.09622,
+            0.05592
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.18262,
+            0.13674,
+            0.25283,
+            0.0,
+            0.25867,
+            0.0,
+            0.23319
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      }
+    },
+    "SpatialBlock_Full31k": {
+      "fold_1": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            1200.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.02,
+            0.05599,
+            0.4208,
+            0.0,
+            0.20493,
+            0.0561,
+            0.21588
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 0.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.0,
+            0.34196,
+            0.0,
+            0.26325,
+            0.10806,
+            0.27281
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.24905,
+            0.48789,
+            0.0,
+            0.16769,
+            0.0,
+            0.21902
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      },
+      "fold_2": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 0.5,
+          "m5_nnls_weights": [
+            0.0,
+            0.0,
+            0.67436,
+            0.0,
+            0.04002,
+            0.0,
+            0.26526
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.25581,
+            0.6123,
+            0.0,
+            0.0,
+            0.0,
+            0.22504
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.26403,
+            0.15448,
+            0.23652,
+            0.0,
+            0.24907,
+            0.0,
+            0.21354
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      },
+      "fold_3": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 0.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.0,
+            0.05813,
+            0.0,
+            0.82406,
+            0.03246,
+            0.18645
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.30622,
+            0.58415,
+            0.0,
+            0.05741,
+            0.08167,
+            0.12833
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.13086,
+            0.03769,
+            0.2661,
+            0.0,
+            0.36941,
+            0.0,
+            0.30029
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      },
+      "fold_4": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            1200.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.05984,
+            0.20682,
+            0.28969,
+            0.16248,
+            0.25923,
+            0.02731,
+            0.05669
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.33188,
+            0.06907,
+            0.00244,
+            0.60322,
+            0.0,
+            0.06544
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.28316,
+            0.10769,
+            0.19412,
+            0.0,
+            0.41872,
+            0.0,
+            0.12394
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      },
+      "fold_5": {
+        "Scaled_Geometric_mean_abundance": {
+          "m1_ridge_cfg": [
+            5000.0,
+            3.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.12172,
+            0.14275,
+            0.0,
+            0.06384,
+            0.62932,
+            0.0,
+            0.1277
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "Scaled_Species_richness": {
+          "m1_ridge_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            3.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.07367,
+            0.28645,
+            0.0,
+            0.0,
+            0.8259,
+            0.0,
+            0.09026
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        },
+        "log1p_Species_richness": {
+          "m1_ridge_cfg": [
+            250.0,
+            8.0
+          ],
+          "m2_aef_cfg": [
+            20000.0,
+            8.0
+          ],
+          "m5_nnls_lam": 3.0,
+          "m5_nnls_weights": [
+            0.0,
+            0.30807,
+            0.08712,
+            0.0,
+            0.72232,
+            0.0,
+            0.09822
+          ],
+          "m5_components": [
+            "1km_ridge",
+            "10m_struct_ridge",
+            "10m_struct_gbdt",
+            "10m_aef_probe",
+            "10m_full_gbdt",
+            "10m_gpu_rsonly",
+            "10m_gpu_neuralchans"
+          ]
+        }
+      }
+    }
+  }
+}
