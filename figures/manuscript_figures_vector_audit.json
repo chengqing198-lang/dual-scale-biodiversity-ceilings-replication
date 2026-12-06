@@ -1,0 +1,56 @@
+{
+  "Fig1": {
+    "file": "Fig1_Global_Mollweide_StateSpace.pdf",
+    "width_mm": 159.2,
+    "height_mm": 152.0,
+    "n_bitmaps": 0,
+    "raw_image_token": false,
+    "fonts": [
+      "BMQQDV+DejaVuSans",
+      "EVICAO+DejaVuSans-Bold"
+    ],
+    "pdf_bytes": 233502,
+    "png_bytes": 675745
+  },
+  "Fig2": {
+    "file": "Fig2_MultiScale_Spatial_Mechanism_Ceiling.pdf",
+    "width_mm": 159.2,
+    "height_mm": 162.0,
+    "n_bitmaps": 0,
+    "raw_image_token": false,
+    "fonts": [
+      "BMQQDV+DejaVuSans",
+      "EVICAO+DejaVuSans-Bold",
+      "GCWXDV+DejaVuSans-Oblique"
+    ],
+    "pdf_bytes": 289142,
+    "png_bytes": 481449
+  },
+  "Fig3": {
+    "file": "Fig3_Metacommunity_Percolation_Reversal.pdf",
+    "width_mm": 159.2,
+    "height_mm": 151.8,
+    "n_bitmaps": 0,
+    "raw_image_token": false,
+    "fonts": [
+      "BMQQDV+DejaVuSans",
+      "HIQOUK+Arial-BoldMT",
+      "HIQOUK+ArialMT"
+    ],
+    "pdf_bytes": 68099,
+    "png_bytes": 472025
+  },
+  "Fig4": {
+    "file": "Fig4_10m_Distillation_Falsification_BioTIME.pdf",
+    "width_mm": 159.2,
+    "height_mm": 163.0,
+    "n_bitmaps": 0,
+    "raw_image_token": false,
+    "fonts": [
+      "BMQQDV+DejaVuSans",
+      "EVICAO+DejaVuSans-Bold"
+    ],
+    "pdf_bytes": 50089,
+    "png_bytes": 434680
+  }
+}
