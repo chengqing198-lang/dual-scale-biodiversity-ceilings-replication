@@ -1,8 +1,8 @@
 {
   "title": "Dual-scale predictability ceilings of local terrestrial biodiversity from space: replication package",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-12-06",
+  "version": "1.1.0",
+  "publication_date": "2026-12-07",
   "creators": [
     {
       "name": "Wang, Chenchen",
@@ -10,7 +10,7 @@
       "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
     }
   ],
-  "description": "Reproducible scripts, multi-scale benchmark summary tables, spatial variance ceiling decompositions, zero-shot BioTIME 2.0 validation outputs, and 159.2 mm pure-vector figures for Dual-scale predictability ceilings of local terrestrial biodiversity from space.",
+  "description": "Reproducible scripts, multi-scale benchmark summary tables, spatial variance ceiling decompositions, zero-shot BioTIME 2.0 validation outputs, 159.2 mm pure-vector main figures (upgraded land-sea contrast & coastlines), and Extended Data Fig. 1 (FactorizedNeuralCHANS & nested M5 hybrid distillation architecture diagram) for Dual-scale predictability ceilings of local terrestrial biodiversity from space (v1.1.0).",
   "access_right": "open",
   "license": "MIT",
   "keywords": [
@@ -25,7 +25,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.24886870",
+      "identifier": "10.5281/zenodo.24886869",
       "relation": "isSupplementTo",
       "resource_type": "publication-preprint",
       "scheme": "doi"

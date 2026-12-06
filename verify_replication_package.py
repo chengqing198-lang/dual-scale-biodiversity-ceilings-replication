@@ -1,4 +1,4 @@
-"""Offline integrity verifier for the Dual-Scale Biodiversity Ceilings replication package."""
+"""Offline integrity verifier for the Dual-Scale Biodiversity Ceilings replication package (v1.1.0)."""
 import csv
 import hashlib
 import json
@@ -18,6 +18,11 @@ def main() -> None:
         assert p.exists(), f"Missing {rel}"
         assert sha256_file(p) == expected, f"Digest mismatch on {rel}"
 
+    zen = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+    assert zen["version"] == "1.1.0", f"Unexpected version: {zen['version']}"
+    assert all("email" not in c for c in zen["creators"]), "Email must not appear in .zenodo.json creators"
+    assert any(r.get("identifier") == "10.5281/zenodo.24886869" for r in zen.get("related_identifiers", [])), "Missing preprint Concept DOI"
+
     with (ROOT / "tables_phase2/phase2_benchmark_summary.csv").open(encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
     m5 = [r for r in rows if r["regime"] == "CrossStudy_NEE2026" and r["target"] == "Scaled_Geometric_mean_abundance" and r["model"] == "P2_M5_10m_Hybrid_Distillation"][0]
@@ -29,14 +34,16 @@ def main() -> None:
 
     try:
         import pymupdf
-        for pdf_file in sorted((ROOT / "figures").glob("Fig*.pdf")):
+        pdfs = sorted((ROOT / "figures").glob("*.pdf"))
+        assert len(pdfs) == 5, f"Expected 5 pure-vector figure PDFs, found {len(pdfs)}"
+        for pdf_file in pdfs:
             with pymupdf.open(pdf_file) as doc:
-                assert len(doc) == 1 and len(doc[0].get_images()) == 0
+                assert len(doc) == 1 and len(doc[0].get_images(full=True)) == 0
                 assert abs(doc[0].rect.width - 451.276) < 0.6
     except ImportError:
         pass
 
-    print(f"Verified {len(manifest)} file digests, benchmark summaries, and pure-vector figure PDFs.")
+    print(f"Verified {len(manifest)} file digests, .zenodo.json v1.1.0 metadata, benchmark summaries, and 5 pure-vector figure PDFs.")
     print("ALL_REPLICATION_CHECKS_PASS")
 
 
