@@ -1,42 +1,62 @@
 {
   "Fig1_Global_Mollweide_StateSpace": {
-    "source": "Fig1_Variant_A",
     "width_mm": 159.2,
-    "height_mm": 152.0,
+    "height_mm": 171.0,
+    "font_family": "Times New Roman",
+    "min_font_pt": 7.0,
     "n_bitmaps": 0,
-    "raw_image_token": false,
-    "pdf_bytes": 236638
+    "series_linter_errors": 0,
+    "series_linter_warnings": 0,
+    "max_abs_data_diff": 0.0,
+    "pdf_bytes": 276215,
+    "png_bytes": 1578490
   },
   "Fig2_MultiScale_Spatial_Mechanism_Ceiling": {
-    "source": "Fig2_Variant_A",
     "width_mm": 159.2,
-    "height_mm": 162.0,
+    "height_mm": 183.0,
+    "font_family": "Times New Roman",
+    "min_font_pt": 7.0,
     "n_bitmaps": 0,
-    "raw_image_token": false,
-    "pdf_bytes": 295497
+    "series_linter_errors": 0,
+    "series_linter_warnings": 0,
+    "max_abs_data_diff": 0.0,
+    "pdf_bytes": 344809,
+    "png_bytes": 1214349
   },
   "Fig3_Metacommunity_Percolation_Reversal": {
-    "source": "Fig3_Variant_A",
     "width_mm": 159.2,
-    "height_mm": 154.0,
+    "height_mm": 163.0,
+    "font_family": "Times New Roman",
+    "min_font_pt": 7.0,
     "n_bitmaps": 0,
-    "raw_image_token": false,
-    "pdf_bytes": 36834
+    "series_linter_errors": 0,
+    "series_linter_warnings": 0,
+    "max_abs_data_diff": 0.0,
+    "pdf_bytes": 77108,
+    "png_bytes": 754642
   },
   "Fig4_10m_Distillation_Falsification_BioTIME": {
-    "source": "Fig4_Variant_A",
     "width_mm": 159.2,
-    "height_mm": 162.0,
+    "height_mm": 203.0,
+    "font_family": "Times New Roman",
+    "min_font_pt": 7.0,
     "n_bitmaps": 0,
-    "raw_image_token": false,
-    "pdf_bytes": 46598
+    "series_linter_errors": 0,
+    "series_linter_warnings": 0,
+    "max_abs_data_diff": 0.0,
+    "pdf_bytes": 89997,
+    "png_bytes": 1029486
   },
   "ExtendedDataFig1_NeuralCHANS_Distillation_Architecture": {
-    "source": "ArchFig_Variant_B",
     "width_mm": 159.2,
-    "height_mm": 132.0,
+    "height_mm": 168.98,
+    "font_family": "Times New Roman",
+    "min_font_pt": 7.0,
     "n_bitmaps": 0,
-    "raw_image_token": false,
-    "pdf_bytes": 54315
+    "series_linter_errors": 0,
+    "series_linter_warnings": 0,
+    "max_abs_data_diff": 0.0,
+    "pdf_bytes": 85747,
+    "png_bytes": 1053142
   }
 }
