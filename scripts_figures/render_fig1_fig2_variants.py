@@ -23,7 +23,7 @@ import pymupdf
 from pyproj import Transformer
 from scipy.stats import gaussian_kde
 
-ROOT = Path(r"D:\汇报展示\paper10_local_biodiversity_metacommunity_distillation")
+ROOT = Path(__file__).resolve().parents[1]
 ASSET_DIR = ROOT / "manuscript" / "assets"
 OUT_DIR = ROOT / "figure_gallery_user_selection_v2"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -271,7 +271,7 @@ def fig1_variant_a(df, st, bt_st, land_wgs):
         cmap=trunc_cmap("viridis", 0.10, 0.90), vmin=1.2, vmax=3.8, lw=0.15, edgecolors="white",
     )
     ax_b.axvline(25.0, color=BRICK, lw=1.0, ls="--", zorder=5)
-    ax_b.text(27.0, 39.5, "H* = 25% cliff", color=BRICK, fontsize=6.1, fontweight="bold", va="top")
+    ax_b.text(27.0, 39.5, "In-sample H* = 25%", color=BRICK, fontsize=6.1, fontweight="bold", va="top")
     ax_b.set_xlim(0, 100)
     ax_b.set_ylim(0, 42)
     ax_b.set_xlabel("10-m natural habitat within 500 m (%)")
@@ -871,7 +871,7 @@ def fig2_variant_b(npz, sites, corr_j, ceil, summ, smax):
     ax_a2.set_xlabel("10-m canopy (m)", fontsize=6.0)
     ax_a2.set_ylabel("Avian richness", fontsize=6.0)
     ax_a2.set_title("Inside 1 cell (n = 6)\n1-km cover: 0.97\u20130.98", fontsize=6.0, fontweight="bold", loc="left", pad=3)
-    ax_a2.text(0.05, 0.94, "All 70 plots:\nr(10m) = +0.355\nr(1km) = +0.003", transform=ax_a2.transAxes, fontsize=5.1, va="top", ha="left", color=MARINE, fontweight="bold")
+    ax_a2.text(0.05, 0.94, "All 70 plotrelative_workspace_path = +0.355\nr(1km) = +0.003", transform=ax_a2.transAxes, fontsize=5.1, va="top", ha="left", color=MARINE, fontweight="bold")
     style_classic(ax_a2)
 
     # Panel b: Category-colored diverging lollipop (mean +/- min-max across 3 responses)

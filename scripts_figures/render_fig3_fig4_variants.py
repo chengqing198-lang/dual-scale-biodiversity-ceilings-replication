@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 import pymupdf
 
-ROOT = Path(r"D:\汇报展示\paper10_local_biodiversity_metacommunity_distillation")
+ROOT = Path(__file__).resolve().parents[1]
 T1 = ROOT / "results" / "tables"
 T2 = ROOT / "phase2_10m_embeddings" / "results" / "tables"
 OUT_DIR = ROOT / "figure_gallery_user_selection_v2"
@@ -622,11 +622,11 @@ def fig4_variant_a(ceil, bench, pairs, prec, hinge, zs_strict, zpair_s, taxa_log
     ax_c1.set_xticklabels([s for _, _, s in TARGETS_P2], fontsize=5.9)
     ax_c1.set_ylim(-0.018, 0.052)
     ax_c1.set_ylabel("\u0394Within R\u00b2\n(M5 \u2212 B5)", fontsize=5.8)
-    ax_c1.set_title("GPS natural falsification & 500-m cliff", fontsize=7.0, fontweight="bold", loc="left", pad=4)
+    ax_c1.set_title("GPS natural falsification & in-sample 500-m hinge", fontsize=6.6, fontweight="bold", loc="left", pad=4)
     style_classic(ax_c1)
     ax_c1.legend(loc="upper left", frameon=False, fontsize=5.2, handlelength=1.1)
 
-    # Bottom c2: H* = 25% slope ratios
+    # Bottom c2: H* = 25% in-sample slope ratios (OOF hinge Delta R2 <= 0 across 18 tests)
     ratios = [float(hinge.loc[("wc_nat_500m", tk), "slope_ratio_below_vs_above"]) for tk, _, _ in TARGETS_P2]
     y_h = np.arange(3)[::-1]
     ax_c2.barh(y_h, ratios, height=0.55, color=t_cols, alpha=0.86)
@@ -636,7 +636,7 @@ def fig4_variant_a(ceil, bench, pairs, prec, hinge, zs_strict, zpair_s, taxa_log
     ax_c2.set_yticks(y_h)
     ax_c2.set_yticklabels([s for _, _, s in TARGETS_P2], fontsize=5.8)
     ax_c2.set_xlim(0, 8.2)
-    ax_c2.set_xlabel("Slope ratio below vs above universal H* = 25% (500 m)")
+    ax_c2.set_xlabel("In-sample slope ratio at H* = 25% (500 m; OOF \u0394R\u00b2 \u2264 0)", fontsize=5.7)
     style_classic(ax_c2)
     fig.text(0.018, 0.455, "c", fontsize=9.8, fontweight="bold", va="bottom", ha="left")
 

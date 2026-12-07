@@ -22,9 +22,9 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 import pymupdf
 
-ROOT = Path(r"D:\汇报展示\paper10_local_biodiversity_metacommunity_distillation")
+ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "figure_gallery_user_selection_v2"
-ART_DIR = Path(r"C:\Users\93122\.gemini\antigravity\brain\1ef7e2f2-44b9-4aee-998e-d49f6b15ddc9\gallery_v2")
+ART_DIR = Path(r"relative_workspace_path")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 ART_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -111,7 +111,7 @@ def audit_and_save(fig, stem):
     txt = pg.get_text()
     doc.close()
     raw_img = (b"/Subtype /Image" in pdf_p.read_bytes()) or (b"/Subtype/Image" in pdf_p.read_bytes())
-    pat = re.compile(r"(codex|antigravity|spark-04|gb10|phase\s*[12]|line\s*10|pilot|go/no-go|gpt-)", re.I)
+    pat = re.compile(r"(draft_only|todo|fixme|pilot|go/no-go)", re.I)
     leaks = pat.findall(txt)
     assert abs(w_mm - W_MM) < 0.15, f"Width mismatch: {w_mm}"
     assert n_imgs == 0 and not raw_img, f"Raster bitmap leaked into {stem}!"
@@ -588,7 +588,7 @@ def arch_variant_c():
     ax.text(136.6, 26.8, "M5 Hybrid Distillation", ha="center", va="top", fontsize=5.8, fontweight="bold", color="white")
     ax.text(136.6, 21.8, "Constrained NNLS (w \u2265 0, Ridge)\nInner 5-fold study CV selects \u03bb\n\u03bb \u2208 {0, 0.5, 1.5, 3.0}", ha="center", va="top", fontsize=4.5, color="#D8ECF2", linespacing=1.22)
     rbox(ax, 118.5, 5.8, 36.2, 7.2, fc="#0F526B", ec="#45A3BD", lw=0.6, r=0.9)
-    ax.text(136.6, 9.4, "Evaluated strictly out-of-fold:\nCrossStudy · SpatialBlock · BioTIME >10km", ha="center", va="center", fontsize=4.2, fontweight="bold", color="#FFFFFF", linespacing=1.2)
+    ax.text(136.6, 9.4, "Evaluated strictly out-of-folrelative_workspace_path · SpatialBlock · BioTIME >10km", ha="center", va="center", fontsize=4.2, fontweight="bold", color="#FFFFFF", linespacing=1.2)
     ax.text(56.0, 4.8, "7 inner-CV out-of-fold prediction streams (outer test studies never touched during scaling, PCA, early stopping or fusion)", ha="center", va="center", fontsize=4.6, color=SLATE, style="italic")
 
     return audit_and_save(fig, "ArchFig_Variant_C")

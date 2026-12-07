@@ -44,7 +44,7 @@ mpl.rcParams.update({
     "ytick.color": "#2B3A42",
 })
 
-ROOT = Path(r"D:\汇报展示\paper10_local_biodiversity_metacommunity_distillation")
+ROOT = Path(__file__).resolve().parents[1]
 MS_DIR = ROOT / "manuscript"
 FIG_DIR = MS_DIR / "figures"
 ASSET_DIR = MS_DIR / "assets"
